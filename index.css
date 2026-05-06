@@ -1,0 +1,423 @@
+/* 
+task 1 */
+
+.firstTask{
+    border: 0.5px solid black;
+    border-radius: 3rem;
+    height: 40rem;
+    margin-top: 3rem;
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.box1 , .box2 , .box3 , .box4 , .box5{
+    border: 0.7px solid black;
+    height: 300px;
+    width: 200px;
+    text-align: center;
+    border-radius: 3rem;
+}
+
+.box1 h1, .box2 h1, .box3 h1, .box4 h1, .box5 h1{
+    margin-top: 6rem;
+}
+
+.box1{
+    background-color: aquamarine;
+    position: relative;
+}
+
+.box2{
+    background-color: blueviolet;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.box3{
+    background-color: brown;
+    position: static;
+}
+
+.box4{
+    background-color: tomato;
+    position: fixed;
+    top: 3rem;
+    right: 0.5rem;
+}
+
+.box5{
+    background-color: springgreen;
+    position: sticky;
+    top: 10%;
+}
+
+/* Task 2 */
+
+.task2{
+    position: fixed;
+    right: 4rem;
+    bottom: 4rem;
+}
+
+.task2 button{
+    padding: 1rem;
+    border-radius: 2rem;
+    border: 0.3px solid gray;
+    cursor: pointer;
+    z-index: 2;
+}
+
+/* Task 3 */
+.task3{
+    background-color: rgb(209, 120, 120);
+    padding: 0.7rem;
+    margin-top: 3rem;
+    position: sticky;
+    top: 10%;
+}
+
+/* Task 4 */
+.task4{
+    margin-top: 24rem;
+    position: relative;
+}
+
+.task4 input{
+    padding: 1rem;
+    width: 97%;
+    border-radius: 3rem;
+    border: 0.5px solid black;
+}
+
+.task4 img{
+    position: absolute;
+    height: 25px;
+    width: 25px;
+    right: 2rem;
+    bottom: 0.8rem;
+}
+
+/* Task 5 */
+.task5{
+    border: 0.6px solid rgb(0, 0, 0);
+    border-radius: 2rem;
+    margin-top: 16rem;
+    padding: 1rem;
+    text-align: center;
+}
+
+.task5 h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.task5 h1::before,
+.task5 h1::after{
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: gray;
+}
+
+
+/* Task 6 */
+
+.task6{
+    position: relative;
+    display: block;
+    cursor: pointer;
+    margin: 40%;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.tooltip-text{
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background: black;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+
+.task6:hover .tooltip-text{
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* Task 7 */
+.task7{
+    border: 0.7px solid gray;
+    height: 800px;
+    width: 98%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.task7 ul li{
+    list-style-type: none;
+}
+
+.task7 ul li::before{
+    content: "";
+    display: inline-block;  
+    width: 20px;
+    height: 20px;
+    background-image: url("./arrow.png");
+    background-size: 20px 20px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Task 8 */
+
+.task8{
+    border: 0.7px solid gray;
+    height: 800px;
+    width: 98%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 24rem;
+}
+
+.testimg{
+    position: relative;
+    display: inline-block;
+}
+
+.task8 img{
+    width: 500px;
+    height: auto;
+    border-radius: 2rem;
+}
+
+.task8 .testimg::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 2rem;
+    background-color: rgba(120, 0, 0, 0.463);
+
+}
+
+/* Task 9 */
+.task9{
+    border: 0.7px solid gray;
+    height: 800px;
+    width: 98%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 24rem;
+}
+
+.task9 button{
+    padding: 2rem;
+    width: 270px;
+    border-radius: 2rem;
+    border: none;
+    background-color: aqua;
+}
+
+.task9 button:hover::before{
+    margin-right: 5px;
+    content: "";
+    display: inline-block;  
+    width: 20px;
+    height: 20px;
+    background-image: url("./arrow.png");
+    background-size: 20px 20px;
+    background-repeat: no-repeat;
+    background-position: center;
+    animation: slide 1s ease-in;
+}
+
+/* Task 10 */
+
+.task10{
+    border: 0.7px solid gray;
+    height: 800px;
+    width: 98%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 24rem;
+}
+
+.box{
+    background-color: tomato;
+    border: 0.7px solid black;
+    height: 200px;
+    width: 200px;
+    text-align: center;
+    border-radius: 3rem;
+    animation: oscillate 3s ease-in;
+    animation-iteration-count: infinite;
+}
+
+/* Task 11 */
+.task11{
+    border: 0.7px solid gray;
+    height: 800px;
+    width: 98%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 24rem;
+}
+
+.task11 img{
+    width: 50px;
+    height: 50px;
+    animation: loading 2s ease-in;
+    animation-iteration-count: infinite;
+}
+
+/* Task 12 */
+.task12{
+    border: 0.7px solid gray;
+    height: 800px;
+    width: 98%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 24rem;
+}
+
+.task12 button{
+    padding: 2rem;
+    width: 270px;
+    border-radius: 2rem;
+    border: none;
+    background-color: aqua;
+}
+
+.task12 button:hover{
+    background-color: tomato;
+}
+
+/* Task 13 */
+
+.task13{
+    border: 0.7px solid gray;
+    height: 800px;
+    width: 98%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 24rem;
+}
+
+.task13 img{
+    width: 500px;
+    height: auto;
+    border-radius: 2rem;
+    animation: pulse 2s ease-in;
+    animation-iteration-count: infinite;
+}
+
+/* Task 14 */
+
+.task14{
+    border: 0.7px solid gray;
+    height: 800px;
+    width: 98%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 24rem;
+}
+
+.task14 img{
+    width: 500px;
+    height: auto;
+    border-radius: 2rem;
+}
+
+.task14 img:hover{
+    transform: rotate(45deg);
+}
+
+@keyframes 
+slide{
+    0%{
+        transform: translateX(-50%);
+        opacity: 0;
+    }
+
+    100%{
+        transform: translateX(0%);
+        opacity: 1;
+    }
+}
+
+@keyframes
+oscillate{
+    0%{
+        transform: translateX(400px);
+        
+    }
+
+    50%{
+        transform: translateX(-400px);
+        
+    }
+
+    100%{
+        transform: translateX(400px);
+        
+    }
+
+}
+
+@keyframes
+pulse{
+    0%{
+        opacity: 0;
+        
+    }
+
+    50%{
+       opacity: 1;
+        
+    }
+
+    100%{
+        opacity: 0;
+        
+    }
+
+}
+
+@keyframes
+loading{
+    0%{
+        transform: rotate(0deg);
+        
+    }
+
+
+    100%{
+        transform: rotate(360deg);
+        
+    }
+
+}
